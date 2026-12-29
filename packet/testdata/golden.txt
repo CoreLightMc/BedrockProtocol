@@ -1,0 +1,940 @@
+LoginPacket 0x1 serverbound=true
+	LoginPacket from 589: d565adcc8bbddd5a
+PlayStatusPacket 0x2 serverbound=false
+	PlayStatusPacket from 589: 31ec8f13a75a46a0
+ServerToClientHandshakePacket 0x3 serverbound=false
+	ServerToClientHandshakePacket from 589: f575ae0e104e6158
+ClientToServerHandshakePacket 0x4 serverbound=true
+	ClientToServerHandshakePacket from 589: a67435537404e0f1
+DisconnectPacket 0x5 serverbound=true
+	DisconnectPacket from 589: 0b58e9ba1f202ca5
+	DisconnectPacket from 622: 83c28ef61f597851
+	DisconnectPacket from 712: 9ad8f561243f8341
+	DisconnectPacket from 975: b3d2d90ab1d2ea64
+ResourcePacksInfoPacket 0x6 serverbound=false
+	ResourcePacksInfoPacket from 589: 75d6c638913327da
+	ResourcePacksInfoPacket from 618: 87eaec37f0cdbc04
+	ResourcePacksInfoPacket from 662: d172f7bb681b6839
+	ResourcePacksInfoPacket from 712: e81c0b41d4fde731
+	ResourcePacksInfoPacket from 729: c03312938d33adcb
+	ResourcePacksInfoPacket from 748: 767ae4077842d381
+	ResourcePacksInfoPacket from 766: 7c3dec48913ba119
+	ResourcePacksInfoPacket from 818: 1219f9a6312e1f11
+	ResourcePacksInfoPacket from 2168: 26365b44c994c12d
+ResourcePackStackPacket 0x7 serverbound=false
+	ResourcePackStackPacket from 589: 724d32966f497865
+	ResourcePackStackPacket from 671: b5f0ca1ca06ae4d9
+	ResourcePackStackPacket from 898: b946380302c6e819
+	ResourcePackStackPacket from 2259: c1949b087b56e094
+ResourcePackClientResponsePacket 0x8 serverbound=true
+	ResourcePackClientResponsePacket from 589: f2efc4288cb8d4e2
+	ResourcePackClientResponsePacket from 2168: ad251c46ffeed05a
+TextPacket 0x9 serverbound=true
+	TextPacket from 589: 00ea037e8b4aa8ca
+	TextPacket from 685: 2dbf4769e89d7eab
+	TextPacket from 898: 271ba79a3d29580e
+	TextPacket from 924: 184709292d4e0bf7
+	TextPacket from 2259: 69d3d7761ef12a19
+SetTimePacket 0xa serverbound=false
+	SetTimePacket from 589: 8e3480e36cfa0de1
+StartGamePacket 0xb serverbound=false
+	StartGamePacket from 589: c08589a90cac9f0d
+	StartGamePacket from 618: 23dc38ceb83e535f
+	StartGamePacket from 671: f3555bfd808f0238
+	StartGamePacket from 685: 301c907950fcda32
+	StartGamePacket from 776: 563ea0bd4616a36c
+	StartGamePacket from 818: 8214b7d819f5f987
+	StartGamePacket from 819: c43f98ef520e9dae
+	StartGamePacket from 827: 97f1cd6ee9991f3b
+	StartGamePacket from 844: 50a72ce835d0f873
+	StartGamePacket from 859: e2ecf9590fddb87e
+	StartGamePacket from 860: 6cdcc53cd4c8524b
+	StartGamePacket from 898: 8db5e72e44b4c6fd
+	StartGamePacket from 924: f10cac2d14f75e10
+	StartGamePacket from 944: 42b42f5f8c644faf
+	StartGamePacket from 975: b8ddccaec7a5c7f4
+	StartGamePacket from 1001: c3c1c768af53ce53
+	StartGamePacket from 2168: 8a6df6d5cfaef5b0
+	StartGamePacket from 2169: b03085f8a3065149
+	StartGamePacket from 2193: 12d8217137e16ef7
+	StartGamePacket from 2225: bdf6b95e59ac6da0
+	StartGamePacket from 2259: da38ddb7247e19b7
+AddPlayerPacket 0xc serverbound=false
+	AddPlayerPacket from 589: 07b353470da0dd40
+	AddPlayerPacket from 712: 41a137a08dcfafe2
+	AddPlayerPacket from 776: da09cfd2d374e26c
+	AddPlayerPacket from 2168: 1888b823fc7a4242
+	AddPlayerPacket from 2225: f94421fc9db43962
+	AddPlayerPacket from 2259: 54bbb7df1658b187
+AddActorPacket 0xd serverbound=false
+	AddActorPacket from 589: 3ef4c154e6ca24e2
+	AddActorPacket from 712: 9449ff12dba98af2
+	AddActorPacket from 2168: 42f8eff78f4ede3d
+	AddActorPacket from 2225: aff0b7a60ea6f660
+	AddActorPacket from 2259: 05f48897e2275490
+RemoveActorPacket 0xe serverbound=false
+	RemoveActorPacket from 589: 13ed3864c8754e82
+AddItemActorPacket 0xf serverbound=false
+	AddItemActorPacket from 589: 0ff9d80940e1413f
+	AddItemActorPacket from 2168: bb3e9e28252adc58
+ServerPlayerPostMovePositionPacket 0x10 serverbound=false
+	ServerPlayerPostMovePositionPacket from 589: 69a651f8d2523229
+TakeItemActorPacket 0x11 serverbound=false
+	TakeItemActorPacket from 589: 4a4cf4bf2c27f619
+MoveActorAbsolutePacket 0x12 serverbound=true
+	MoveActorAbsolutePacket from 589: cea73c7bdb899b5d
+MovePlayerPacket 0x13 serverbound=true
+	MovePlayerPacket from 589: d2587ccd708f76ef
+	MovePlayerPacket from 2168: b3b24971a5ce901c
+PassengerJumpPacket 0x14 serverbound=true
+	PassengerJumpPacket from 589: d8d764565db83d0a
+UpdateBlockPacket 0x15 serverbound=false
+	UpdateBlockPacket from 589: 94a8894eac2a98a0
+	UpdateBlockPacket from 944: 8600745181af6412
+AddPaintingPacket 0x16 serverbound=false
+	AddPaintingPacket from 589: 51054356492e9d99
+TickSyncPacket 0x17 serverbound=true
+	TickSyncPacket from 589: bb90b317ce184f1d
+LevelSoundEventPacketV1 0x18 serverbound=true
+	LevelSoundEventPacketV1 from 589: 7bf17a1913decbfb
+LevelEventPacket 0x19 serverbound=false
+	LevelEventPacket from 589: 9e282c4eea4666a5
+BlockEventPacket 0x1a serverbound=false
+	BlockEventPacket from 589: ed73cb6ed1c8b6e6
+	BlockEventPacket from 944: a7f1fa5c42c0d2e8
+ActorEventPacket 0x1b serverbound=true
+	ActorEventPacket from 589: 045f4a65da37890a
+	ActorEventPacket from 975: 09ac88d846e5d078
+MobEffectPacket 0x1c serverbound=false
+	MobEffectPacket from 589: a583b28ba6d586df
+	MobEffectPacket from 662: a628fb014456befa
+	MobEffectPacket from 748: 69a942e230705aad
+	MobEffectPacket from 898: 53112b8469dd2e41
+UpdateAttributesPacket 0x1d serverbound=false
+	UpdateAttributesPacket from 589: 753fae55c2c7b1db
+	UpdateAttributesPacket from 729: 0d74756b6fae9acb
+InventoryTransactionPacket 0x1e serverbound=true
+	InventoryTransactionPacket from 589: 1b9167c93106b790
+	InventoryTransactionPacket from 712: 3d7e9d81150c0104
+	InventoryTransactionPacket from 944: f88ac93cd9451325
+	InventoryTransactionPacket from 1001: 5b2af9f03a132809
+	InventoryTransactionPacket from 2168: 72ce3608f94c6e53
+	InventoryTransactionPacket from 2193: 25b4b152c3224b3f
+	InventoryTransactionPacket from 2225: 2649bfa505f91b7f
+MobEquipmentPacket 0x1f serverbound=true
+	MobEquipmentPacket from 589: e2f6bacf2658af2d
+	MobEquipmentPacket from 975: 7c2850bf116cceb9
+	MobEquipmentPacket from 2168: bae7b4258b37c161
+MobArmorEquipmentPacket 0x20 serverbound=true
+	MobArmorEquipmentPacket from 589: aad4d41947dbd4e7
+	MobArmorEquipmentPacket from 712: 218a5d099bfeca36
+	MobArmorEquipmentPacket from 1001: 55c7f8d46db41336
+	MobArmorEquipmentPacket from 2168: 13ee5e8ab519dcf0
+InteractPacket 0x21 serverbound=true
+	InteractPacket from 589: 905126f9cbeda269
+	InteractPacket from 898: 1a85f37294d10ddb
+BlockPickRequestPacket 0x22 serverbound=true
+	BlockPickRequestPacket from 589: 4bd96be4067e295b
+ActorPickRequestPacket 0x23 serverbound=true
+	ActorPickRequestPacket from 589: cba7a59e795d00ad
+PlayerActionPacket 0x24 serverbound=true
+	PlayerActionPacket from 589: 1e1dad79858413cc
+	PlayerActionPacket from 944: e63af2918d82f392
+HurtArmorPacket 0x26 serverbound=false
+	HurtArmorPacket from 589: 5e4682b9797a1574
+SetActorDataPacket 0x27 serverbound=true
+	SetActorDataPacket from 589: c5019a5a5647a723
+	SetActorDataPacket from 2168: 3ad43a84da451901
+SetActorMotionPacket 0x28 serverbound=true
+	SetActorMotionPacket from 589: a9e41cc2e9d8b145
+	SetActorMotionPacket from 662: 5ecd07c696d5773d
+SetActorLinkPacket 0x29 serverbound=true
+	SetActorLinkPacket from 589: 60059efe2db51bce
+	SetActorLinkPacket from 712: 406973a9f0d77964
+SetHealthPacket 0x2a serverbound=false
+	SetHealthPacket from 589: 10dda4fcb6407933
+SetSpawnPositionPacket 0x2b serverbound=false
+	SetSpawnPositionPacket from 589: c20bed5dcbca920e
+	SetSpawnPositionPacket from 944: d0e8f9729f5db605
+AnimatePacket 0x2c serverbound=true
+	AnimatePacket from 589: 393f0f79ffc56ec1
+	AnimatePacket from 859: 778769d67e1ec88a
+	AnimatePacket from 898: e4f7afe9bc84f867
+	AnimatePacket from 2225: 8b1a34f8e838d727
+RespawnPacket 0x2d serverbound=true
+	RespawnPacket from 589: 5cb366a0ff5ef1fd
+ContainerOpenPacket 0x2e serverbound=false
+	ContainerOpenPacket from 589: f0c1dc6f63f1df2e
+	ContainerOpenPacket from 944: d88d13df0d84d1d5
+ContainerClosePacket 0x2f serverbound=true
+	ContainerClosePacket from 589: aa55c7b5b1d4b280
+	ContainerClosePacket from 685: 5684d4e7c655f41b
+PlayerHotbarPacket 0x30 serverbound=true
+	PlayerHotbarPacket from 589: 4c56135d542dfa48
+InventoryContentPacket 0x31 serverbound=false
+	InventoryContentPacket from 589: f90dd3fe563b4aa3
+	InventoryContentPacket from 712: 43bfbf8753c0c939
+	InventoryContentPacket from 729: d94809a7a07431c1
+	InventoryContentPacket from 748: 2e7e93cfbb7e1820
+	InventoryContentPacket from 1001: 905552ff987a99d5
+	InventoryContentPacket from 2168: dd8dd26808be48b2
+InventorySlotPacket 0x32 serverbound=false
+	InventorySlotPacket from 589: 198e81ebfb3ea3c1
+	InventorySlotPacket from 594: 2e153d83d7ad5eb7
+	InventorySlotPacket from 618: a116c22a5f8e4707
+	InventorySlotPacket from 622: 778c48da14834529
+	InventorySlotPacket from 630: f52cc569298f9538
+	InventorySlotPacket from 649: a722e8c83df8acb9
+	InventorySlotPacket from 662: 4c625a18e5b8698a
+	InventorySlotPacket from 671: a1ee5683a50e32cd
+	InventorySlotPacket from 685: 6f365d70cfbcfacc
+	InventorySlotPacket from 686: 4bdb30f96fb82e1f
+	InventorySlotPacket from 712: 504b7522fd0ec9f5
+	InventorySlotPacket from 729: 39943a06e58aaf0c
+	InventorySlotPacket from 748: 5e28a523a35979f6
+	InventorySlotPacket from 766: 43c466d23c3439a5
+	InventorySlotPacket from 776: f6357dba95664a41
+	InventorySlotPacket from 786: a09486efb6d61531
+	InventorySlotPacket from 800: 41e563294dc212bd
+	InventorySlotPacket from 818: dbdf919d0e1ef034
+	InventorySlotPacket from 819: 14bddb513fc0aba5
+	InventorySlotPacket from 827: b89b3930e3929ba7
+	InventorySlotPacket from 844: b23f838241ec1ae2
+	InventorySlotPacket from 859: e05e3c61d38ebd2a
+	InventorySlotPacket from 860: 7fdf26521f23e9bf
+	InventorySlotPacket from 898: b04453cf4c806780
+	InventorySlotPacket from 924: 4812009d76d54b47
+	InventorySlotPacket from 944: aca85c317a0bd590
+	InventorySlotPacket from 975: 007e788ad5dd0dd1
+	InventorySlotPacket from 2168: b271c0ef8d1c858a
+ContainerSetDataPacket 0x33 serverbound=false
+	ContainerSetDataPacket from 589: dfcf76ab9985bda0
+CraftingDataPacket 0x34 serverbound=false
+	CraftingDataPacket from 589: 2cd5d14f5923c67d
+	CraftingDataPacket from 671: c95f5e8f5b79be26
+	CraftingDataPacket from 685: d8fb674b228e4f09
+	CraftingDataPacket from 975: c43f86ad28ea9f17
+	CraftingDataPacket from 2168: 6a1d738490ac5d4d
+CraftingEventPacket 0x35 serverbound=true
+	CraftingEventPacket from 589: 86d502f4ee3b7c29
+	CraftingEventPacket from 2168: df2119b82324a97f
+GuiDataPickItemPacket 0x36 serverbound=false
+	GuiDataPickItemPacket from 589: 65934c8878181629
+BlockActorDataPacket 0x38 serverbound=true
+	BlockActorDataPacket from 589: 9724e71d2fea2f77
+	BlockActorDataPacket from 944: a729be022030bbc4
+PlayerInputPacket 0x39 serverbound=true
+	PlayerInputPacket from 589: 1ed0062573a9cbb5
+LevelChunkPacket 0x3a serverbound=false
+	LevelChunkPacket from 589: 7b3ee7642eea85f5
+	LevelChunkPacket from 649: 23599d60821a90b7
+	LevelChunkPacket from 2168: 8c475a9905e56fa9
+	LevelChunkPacket from 2225: 98dc5539b18df831
+SetCommandsEnabledPacket 0x3b serverbound=false
+	SetCommandsEnabledPacket from 589: 49c1dc9636b20f54
+SetDifficultyPacket 0x3c serverbound=true
+	SetDifficultyPacket from 589: cec99426a2ac36e1
+ChangeDimensionPacket 0x3d serverbound=false
+	ChangeDimensionPacket from 589: 7c5f5225fe676883
+	ChangeDimensionPacket from 712: 5b309e436e1e91f0
+SetPlayerGameTypePacket 0x3e serverbound=true
+	SetPlayerGameTypePacket from 589: 851c2ffe9e9a2538
+PlayerListPacket 0x3f serverbound=false
+	PlayerListPacket from 589: 8a30e1a6c9581ce6
+	PlayerListPacket from 2168: 8f767ecde4a979cd
+	PlayerListPacket from 2225: 496c84bedbd63b99
+SimpleEventPacket 0x40 serverbound=true
+	SimpleEventPacket from 589: 8947ba0f8ff90405
+LegacyTelemetryEventPacket 0x41 serverbound=false
+	LegacyTelemetryEventPacket from 589: 9feaf7f80c0fdeab
+SpawnExperienceOrbPacket 0x42 serverbound=true
+	SpawnExperienceOrbPacket from 589: 1c2d4e6c737f7352
+ClientboundMapItemDataPacket 0x43 serverbound=false
+	ClientboundMapItemDataPacket from 589: e81da401f238648b
+	ClientboundMapItemDataPacket from 944: 10d90c33b273458c
+	ClientboundMapItemDataPacket from 2168: fa6c6cb944d2f9e6
+MapInfoRequestPacket 0x44 serverbound=true
+	MapInfoRequestPacket from 589: 96e167abe4d86473
+RequestChunkRadiusPacket 0x45 serverbound=true
+	RequestChunkRadiusPacket from 589: 974e2b12bcbb4ffe
+ChunkRadiusUpdatedPacket 0x46 serverbound=false
+	ChunkRadiusUpdatedPacket from 589: 3017998e138c6f53
+GameRulesChangedPacket 0x48 serverbound=false
+	GameRulesChangedPacket from 589: e69677359c53dc7d
+	GameRulesChangedPacket from 844: 2d92b56104f80b21
+	GameRulesChangedPacket from 2168: 346fa0726129c0a3
+CameraPacket 0x49 serverbound=false
+	CameraPacket from 589: f7fce099011afcb3
+BossEventPacket 0x4a serverbound=true
+	BossEventPacket from 589: 68481905f478438d
+	BossEventPacket from 776: e5d9c099d8487b77
+	BossEventPacket from 1001: 3ff1fca8459cd2c8
+	BossEventPacket from 2193: 6d33a1ebb74bf09e
+ShowCreditsPacket 0x4b serverbound=true
+	ShowCreditsPacket from 589: 116e022e096a8f85
+AvailableCommandsPacket 0x4c serverbound=false
+	AvailableCommandsPacket from 589: 2aee304315dc4be5
+	AvailableCommandsPacket from 594: 436f27d6bd381bb5
+	AvailableCommandsPacket from 898: 381a713a3381558d
+CommandRequestPacket 0x4d serverbound=true
+	CommandRequestPacket from 589: 51b32ad8339c9a63
+	CommandRequestPacket from 898: a14df6907eef39ba
+CommandBlockUpdatePacket 0x4e serverbound=true
+	CommandBlockUpdatePacket from 589: 25504f5899babfc5
+	CommandBlockUpdatePacket from 776: 7cbe9a6b99bf7941
+	CommandBlockUpdatePacket from 944: 44469b4530809bf1
+	CommandBlockUpdatePacket from 2259: 61652caca49db7a0
+CommandOutputPacket 0x4f serverbound=false
+	CommandOutputPacket from 589: a95086062935c43d
+	CommandOutputPacket from 898: 116a9ef860ff2ec7
+	CommandOutputPacket from 2259: 94ac432e0fd4739f
+UpdateTradePacket 0x50 serverbound=false
+	UpdateTradePacket from 589: 71f278dc9a50f50d
+UpdateEquipPacket 0x51 serverbound=false
+	UpdateEquipPacket from 589: 2f1b47e159e4f5c5
+ResourcePackDataInfoPacket 0x52 serverbound=false
+	ResourcePackDataInfoPacket from 589: 7e9d2189c05d0d1b
+ResourcePackChunkDataPacket 0x53 serverbound=false
+	ResourcePackChunkDataPacket from 589: 28c11a0a1f9cccc8
+ResourcePackChunkRequestPacket 0x54 serverbound=true
+	ResourcePackChunkRequestPacket from 589: 47e8ccc7e6d45f2e
+TransferPacket 0x55 serverbound=false
+	TransferPacket from 589: 74ef9eedff627b30
+	TransferPacket from 729: 966ca3780e462853
+	TransferPacket from 2168: acd64c6f76ec90ac
+	TransferPacket from 2259: 2fd5617cc3102dc4
+PlaySoundPacket 0x56 serverbound=false
+	PlaySoundPacket from 589: a05a4443dde5c6c9
+	PlaySoundPacket from 944: b57b308ee10e99d6
+	PlaySoundPacket from 975: b77c02d7f0cadf12
+	PlaySoundPacket from 2168: f1c56cc0c387559e
+	PlaySoundPacket from 2193: 94564c6199406a61
+	PlaySoundPacket from 2259: d6b33c2230a45236
+StopSoundPacket 0x57 serverbound=false
+	StopSoundPacket from 589: 513d33d4232981c1
+	StopSoundPacket from 712: b570880e56aced9a
+SetTitlePacket 0x58 serverbound=false
+	SetTitlePacket from 589: d49171734b36211c
+	SetTitlePacket from 712: 24733546a07c23ec
+AddBehaviorTreePacket 0x59 serverbound=false
+	AddBehaviorTreePacket from 589: 930ff38c3cea2665
+StructureBlockUpdatePacket 0x5a serverbound=true
+	StructureBlockUpdatePacket from 589: 9339c8d01c3c1edc
+	StructureBlockUpdatePacket from 776: 348b49847260163e
+	StructureBlockUpdatePacket from 944: 5a24297934d16860
+	StructureBlockUpdatePacket from 2168: e5a02511b7866a82
+	StructureBlockUpdatePacket from 2259: 10b91b7fe944ea59
+ShowStoreOfferPacket 0x5b serverbound=false
+	ShowStoreOfferPacket from 589: c8541fe88549bcc4
+	ShowStoreOfferPacket from 630: 74400584be3b96c4
+	ShowStoreOfferPacket from 859: 603a67c8631610ba
+PurchaseReceiptPacket 0x5c serverbound=true
+	PurchaseReceiptPacket from 589: 8883a530c1514ebd
+PlayerSkinPacket 0x5d serverbound=true
+	PlayerSkinPacket from 589: c0bf54c737e34456
+	PlayerSkinPacket from 2168: ba38a941aac10162
+	PlayerSkinPacket from 2225: c363a57708c084c5
+SubClientLoginPacket 0x5e serverbound=true
+	SubClientLoginPacket from 589: 0ef888df99228839
+AutomationClientConnectPacket 0x5f serverbound=false
+	AutomationClientConnectPacket from 589: 6ce0fd3f86909d2a
+SetLastHurtByPacket 0x60 serverbound=false
+	SetLastHurtByPacket from 589: e0b457b06838f7dc
+BookEditPacket 0x61 serverbound=true
+	BookEditPacket from 589: 79e4dce146222c86
+	BookEditPacket from 924: 6e0ad4c53484068d
+NpcRequestPacket 0x62 serverbound=true
+	NpcRequestPacket from 589: 1f04ef0066d139a4
+PhotoTransferPacket 0x63 serverbound=false
+	PhotoTransferPacket from 589: 210aca28042262bf
+ModalFormRequestPacket 0x64 serverbound=false
+	ModalFormRequestPacket from 589: 1f707cd587edf597
+ModalFormResponsePacket 0x65 serverbound=true
+	ModalFormResponsePacket from 589: 16a2e7a582f42b9d
+ServerSettingsRequestPacket 0x66 serverbound=true
+	ServerSettingsRequestPacket from 589: 86fe84c706e2abc1
+ServerSettingsResponsePacket 0x67 serverbound=false
+	ServerSettingsResponsePacket from 589: a6ec0366ef8d9199
+ShowProfilePacket 0x68 serverbound=false
+	ShowProfilePacket from 589: eedc97485c4cdd25
+SetDefaultGameTypePacket 0x69 serverbound=true
+	SetDefaultGameTypePacket from 589: 1af19bab430776e2
+RemoveObjectivePacket 0x6a serverbound=false
+	RemoveObjectivePacket from 589: e8604dfdc4e28108
+SetDisplayObjectivePacket 0x6b serverbound=false
+	SetDisplayObjectivePacket from 589: f039df28c83d6490
+SetScorePacket 0x6c serverbound=false
+	SetScorePacket from 589: 7ab13be72edc84d6
+	SetScorePacket from 2168: e35bb4decac51547
+	SetScorePacket from 2169: bb87302711c4c2e6
+LabTablePacket 0x6d serverbound=true
+	LabTablePacket from 589: eb0f1f7afb1fefae
+UpdateBlockSyncedPacket 0x6e serverbound=false
+	UpdateBlockSyncedPacket from 589: d36e6a118a27f4d6
+	UpdateBlockSyncedPacket from 944: 9bedf50d82c3a42a
+MoveActorDeltaPacket 0x6f serverbound=false
+	MoveActorDeltaPacket from 589: 087e79bf6123c4ed
+	MoveActorDeltaPacket from 2168: c397ac4d05987e05
+	MoveActorDeltaPacket from 2193: e2a3aac6ef12d3ed
+SetScoreboardIdentityPacket 0x70 serverbound=false
+	SetScoreboardIdentityPacket from 589: bb7b51523fb81752
+	SetScoreboardIdentityPacket from 2168: f0ff165737571d29
+SetLocalPlayerAsInitializedPacket 0x71 serverbound=true
+	SetLocalPlayerAsInitializedPacket from 589: 3ee27ddd46b83d80
+UpdateSoftEnumPacket 0x72 serverbound=false
+	UpdateSoftEnumPacket from 589: 99355c9d395a9140
+NetworkStackLatencyPacket 0x73 serverbound=true
+	NetworkStackLatencyPacket from 589: d000dd9afa499d32
+SpawnParticleEffectPacket 0x76 serverbound=false
+	SpawnParticleEffectPacket from 589: 8b6860531641bf42
+AvailableActorIdentifiersPacket 0x77 serverbound=false
+	AvailableActorIdentifiersPacket from 589: 4411c1c3842b4447
+LevelSoundEventPacketV2 0x78 serverbound=true
+	LevelSoundEventPacketV2 from 589: 8d64674925d5048a
+NetworkChunkPublisherUpdatePacket 0x79 serverbound=false
+	NetworkChunkPublisherUpdatePacket from 589: dbdafacd9310e470
+BiomeDefinitionListPacket 0x7a serverbound=false
+	BiomeDefinitionListPacket from 589: c8c208c5297d6735
+	BiomeDefinitionListPacket from 800: 6d49358148b5e51e
+	BiomeDefinitionListPacket from 827: 2cdae674461d9618
+	BiomeDefinitionListPacket from 844: bc510b83b2b5748b
+	BiomeDefinitionListPacket from 859: be87c59edd146bfb
+	BiomeDefinitionListPacket from 924: 51a1e516def9221d
+	BiomeDefinitionListPacket from 975: 5d73c3b7df70f2b3
+LevelSoundEventPacket 0x7b serverbound=true
+	LevelSoundEventPacket from 589: 3bdf291ae52f3433
+	LevelSoundEventPacket from 786: ca0d66413f80812d
+	LevelSoundEventPacket from 975: 9ef617e4827b9359
+	LevelSoundEventPacket from 1001: c43996dc0ee53389
+LevelEventGenericPacket 0x7c serverbound=false
+	LevelEventGenericPacket from 589: 9e38c94546366897
+LecternUpdatePacket 0x7d serverbound=true
+	LecternUpdatePacket from 589: 959cced91c5e126d
+	LecternUpdatePacket from 662: 3bc0d631777e5482
+	LecternUpdatePacket from 944: 532cd5853b690634
+ClientCacheStatusPacket 0x81 serverbound=true
+	ClientCacheStatusPacket from 589: 4213baa1ab7e665a
+OnScreenTextureAnimationPacket 0x82 serverbound=false
+	OnScreenTextureAnimationPacket from 589: ffa2e89a7cf82c69
+MapCreateLockedCopyPacket 0x83 serverbound=true
+	MapCreateLockedCopyPacket from 589: 63f2976db773499a
+StructureTemplateDataRequestPacket 0x84 serverbound=true
+	StructureTemplateDataRequestPacket from 589: 45f96a4941732fdf
+	StructureTemplateDataRequestPacket from 944: 98b0b1ac19fb5239
+StructureTemplateDataResponsePacket 0x85 serverbound=false
+	StructureTemplateDataResponsePacket from 589: 73c470f5145de06f
+ClientCacheBlobStatusPacket 0x87 serverbound=true
+	ClientCacheBlobStatusPacket from 589: 1236776ca7eaaebf
+	ClientCacheBlobStatusPacket from 1001: 9b68a70abda38aa9
+ClientCacheMissResponsePacket 0x88 serverbound=false
+	ClientCacheMissResponsePacket from 589: 3afe45936291059a
+EducationSettingsPacket 0x89 serverbound=false
+	EducationSettingsPacket from 589: 99543465d9b45510
+EmotePacket 0x8a serverbound=true
+	EmotePacket from 589: 87b09ac4abd5daaa
+	EmotePacket from 729: 8ae6371b1c75c39c
+MultiplayerSettingsPacket 0x8b serverbound=true
+	MultiplayerSettingsPacket from 589: 8a4f8cda81032f04
+SettingsCommandPacket 0x8c serverbound=true
+	SettingsCommandPacket from 589: ef5a73eeb0c5232f
+AnvilDamagePacket 0x8d serverbound=true
+	AnvilDamagePacket from 589: 11b0b952b5498c94
+	AnvilDamagePacket from 944: 34a12ea58001d7a5
+	AnvilDamagePacket from 2168: 2cf98df95a8f75bb
+CompletedUsingItemPacket 0x8e serverbound=false
+	CompletedUsingItemPacket from 589: 26a4e7bd691560ee
+NetworkSettingsPacket 0x8f serverbound=false
+	NetworkSettingsPacket from 589: 53dd4845eb9197cd
+	NetworkSettingsPacket from 2259: f4185bc5b344eb14
+PlayerAuthInputPacket 0x90 serverbound=true
+	PlayerAuthInputPacket from 589: 1db6d5fc630dbe46
+	PlayerAuthInputPacket from 594: f46840123391a7d3
+	PlayerAuthInputPacket from 618: 6c35d201804ae3c2
+	PlayerAuthInputPacket from 622: 41dea23b1cc64581
+	PlayerAuthInputPacket from 630: c4ad2d1e66ff0906
+	PlayerAuthInputPacket from 649: 2f2ed898d5a34f10
+	PlayerAuthInputPacket from 662: 3ef06dc8a6756ac0
+	PlayerAuthInputPacket from 671: bca1e71875b6a07d
+	PlayerAuthInputPacket from 685: 5b2f08991d70e6e1
+	PlayerAuthInputPacket from 686: 21da956414e316cf
+	PlayerAuthInputPacket from 712: 6ffc2481072058bf
+	PlayerAuthInputPacket from 729: 6c25edb6b8acd4a4
+	PlayerAuthInputPacket from 748: db581681f30fad31
+	PlayerAuthInputPacket from 766: a52e996db9f4bef5
+	PlayerAuthInputPacket from 776: 03de674b08a7a434
+	PlayerAuthInputPacket from 786: ab78f6a3ad198c9e
+	PlayerAuthInputPacket from 800: 24c4b9dfa4da0b8a
+	PlayerAuthInputPacket from 818: a52082359200e66b
+	PlayerAuthInputPacket from 819: 57729c0689eb82cf
+	PlayerAuthInputPacket from 827: 6dab50b3ae9c1b12
+	PlayerAuthInputPacket from 844: b807d9cb13d00e76
+	PlayerAuthInputPacket from 859: 07716e1930771530
+	PlayerAuthInputPacket from 860: d8740f20694b9a9f
+	PlayerAuthInputPacket from 898: 91879cf9430e0e82
+	PlayerAuthInputPacket from 924: 8d32c7a99d58d786
+	PlayerAuthInputPacket from 944: b758b434217774a8
+	PlayerAuthInputPacket from 975: f61f1e2542bb1f45
+	PlayerAuthInputPacket from 1001: ba6bb1e987a1f1d6
+	PlayerAuthInputPacket from 2168: cf6a77dd44074ac9
+	PlayerAuthInputPacket from 2169: 2a6c5dca0dd732ad
+	PlayerAuthInputPacket from 2193: bb81686fc27414b7
+	PlayerAuthInputPacket from 2225: bc250931cb9ef929
+	PlayerAuthInputPacket from 2259: 327766697042bd3a
+CreativeContentPacket 0x91 serverbound=false
+	CreativeContentPacket from 589: d4133026b183121d
+	CreativeContentPacket from 776: 0c8c110c9d4e9644
+	CreativeContentPacket from 2168: 38352ca8bc0c195b
+PlayerEnchantOptionsPacket 0x92 serverbound=false
+	PlayerEnchantOptionsPacket from 589: 251cb026987755b7
+	PlayerEnchantOptionsPacket from 975: b3c455f6075e0200
+ItemStackRequestPacket 0x93 serverbound=true
+	ItemStackRequestPacket from 589: 94e96ff07c5ab553
+	ItemStackRequestPacket from 594: 12354843bac9cc61
+	ItemStackRequestPacket from 618: 07d9d00bade1aed8
+	ItemStackRequestPacket from 622: a33e99b675ab8823
+	ItemStackRequestPacket from 630: 4700436f50a96f40
+	ItemStackRequestPacket from 649: 3c7c8fc71e7f2f43
+	ItemStackRequestPacket from 662: 16a570390ad9d334
+	ItemStackRequestPacket from 671: b56eb736bf8776c0
+	ItemStackRequestPacket from 685: 695dc7ccc07df852
+	ItemStackRequestPacket from 686: 5b750bec9ac6a13b
+	ItemStackRequestPacket from 712: c5a8e8a484786174
+	ItemStackRequestPacket from 729: a872159b1a05bd30
+	ItemStackRequestPacket from 748: da07ac386a2071de
+	ItemStackRequestPacket from 766: 6c22bb7327f8a063
+	ItemStackRequestPacket from 776: 3ad33abf620e327a
+	ItemStackRequestPacket from 786: 6eee0c1e8f736eef
+	ItemStackRequestPacket from 800: e3fd7c4a9b5f5c10
+	ItemStackRequestPacket from 818: f0bbbb4211eccde2
+	ItemStackRequestPacket from 819: 419a01bae58e5ebe
+	ItemStackRequestPacket from 827: ea01e9bf68049789
+	ItemStackRequestPacket from 844: 8ba7facfc3d2d4e2
+	ItemStackRequestPacket from 859: af97ffc7cc2ae039
+	ItemStackRequestPacket from 860: 79a56b07d61a117a
+	ItemStackRequestPacket from 898: d328be6810583ac6
+	ItemStackRequestPacket from 924: d198e256f50a15ae
+	ItemStackRequestPacket from 944: bc8f6c6c8f69aec7
+	ItemStackRequestPacket from 975: 4ab0d9030f329408
+	ItemStackRequestPacket from 1001: cffc508afc8df4d3
+	ItemStackRequestPacket from 2168: a822d4faa11ce5a6
+	ItemStackRequestPacket from 2169: b71d60b2ddbadce7
+	ItemStackRequestPacket from 2193: 9ef43c004d758223
+	ItemStackRequestPacket from 2225: 3a3cb163928071e9
+	ItemStackRequestPacket from 2259: eb20c2a9108cfa24
+ItemStackResponsePacket 0x94 serverbound=false
+	ItemStackResponsePacket from 589: 971a5bf53838b653
+	ItemStackResponsePacket from 712: fd52c7b1c61cdc68
+	ItemStackResponsePacket from 729: d5181f43c2f7134b
+	ItemStackResponsePacket from 766: 30d0cff6b169a4ee
+	ItemStackResponsePacket from 2168: dab216866183ecd0
+	ItemStackResponsePacket from 2193: 9666a3eb6af16146
+PlayerArmorDamagePacket 0x95 serverbound=false
+	PlayerArmorDamagePacket from 589: 7fc6863494064c66
+	PlayerArmorDamagePacket from 712: 7b823e518acc82d5
+	PlayerArmorDamagePacket from 844: 7365cca2a1d6f6a8
+CodeBuilderPacket 0x96 serverbound=false
+	CodeBuilderPacket from 589: 5215ddb1be292448
+UpdatePlayerGameTypePacket 0x97 serverbound=false
+	UpdatePlayerGameTypePacket from 589: bd25aded94ae20ca
+	UpdatePlayerGameTypePacket from 671: 0a33ba54a483d8be
+	UpdatePlayerGameTypePacket from 748: 9e90a6898ea3814c
+EmoteListPacket 0x98 serverbound=true
+	EmoteListPacket from 589: 5d8b7323f6e5d069
+PositionTrackingDBServerBroadcastPacket 0x99 serverbound=false
+	PositionTrackingDBServerBroadcastPacket from 589: 26ab632392ea88fa
+PositionTrackingDBClientRequestPacket 0x9a serverbound=true
+	PositionTrackingDBClientRequestPacket from 589: f10d1985fd66ec9a
+DebugInfoPacket 0x9b serverbound=true
+	DebugInfoPacket from 589: 11ee75fe065ba7c4
+PacketViolationWarningPacket 0x9c serverbound=true
+	PacketViolationWarningPacket from 589: 406ff17d4cb57cd4
+MotionPredictionHintsPacket 0x9d serverbound=false
+	MotionPredictionHintsPacket from 589: 5b3640a760deb6ce
+AnimateEntityPacket 0x9e serverbound=false
+	AnimateEntityPacket from 589: 24b75a1effdc7d36
+CameraShakePacket 0x9f serverbound=false
+	CameraShakePacket from 589: 94d231d498e47e0a
+PlayerFogPacket 0xa0 serverbound=false
+	PlayerFogPacket from 589: b8e9a8f8cf343112
+CorrectPlayerMovePredictionPacket 0xa1 serverbound=false
+	CorrectPlayerMovePredictionPacket from 589: 313558f93dbd2cab
+	CorrectPlayerMovePredictionPacket from 649: 806a466f3a12bfbf
+	CorrectPlayerMovePredictionPacket from 671: b2aac4118580ded9
+	CorrectPlayerMovePredictionPacket from 712: 0504742417edf160
+	CorrectPlayerMovePredictionPacket from 827: 02924f917eea1c0c
+ItemRegistryPacket 0xa2 serverbound=false
+	ItemRegistryPacket from 589: d7e8e0889cbdead2
+	ItemRegistryPacket from 776: 9c45761e82d222df
+ClientboundDebugRendererPacket 0xa4 serverbound=false
+	ClientboundDebugRendererPacket from 589: 0e8855b56dd5ed88
+	ClientboundDebugRendererPacket from 594: 27f97097fef0da2d
+	ClientboundDebugRendererPacket from 618: e7e51997fb7c5d74
+	ClientboundDebugRendererPacket from 622: 17091f4a91f5cf68
+	ClientboundDebugRendererPacket from 630: 29ff36f4673bfed3
+	ClientboundDebugRendererPacket from 649: 6fcc204bd0c55cdc
+	ClientboundDebugRendererPacket from 662: 61bf6703d4c6c6b1
+	ClientboundDebugRendererPacket from 671: ae2a9cac79c833f9
+	ClientboundDebugRendererPacket from 685: 7e4b8f790a0132f4
+	ClientboundDebugRendererPacket from 686: c30638afbefebe8d
+	ClientboundDebugRendererPacket from 712: 573caf37bf872de1
+	ClientboundDebugRendererPacket from 729: 3ef0a91d5feea85d
+	ClientboundDebugRendererPacket from 748: 8e961b8b9425b71e
+	ClientboundDebugRendererPacket from 766: 0c1f5ef12b7c12ee
+	ClientboundDebugRendererPacket from 776: 0c32e83204e40b27
+	ClientboundDebugRendererPacket from 786: 079ca637715a7c10
+	ClientboundDebugRendererPacket from 800: 7f32c8be6597b5db
+	ClientboundDebugRendererPacket from 818: b3b9b1f420a66207
+	ClientboundDebugRendererPacket from 819: ff526c532eeab93b
+	ClientboundDebugRendererPacket from 827: 8ed32a0b0b333535
+	ClientboundDebugRendererPacket from 844: db7b60169f36d83f
+	ClientboundDebugRendererPacket from 859: 0cc24e49a422dfd2
+	ClientboundDebugRendererPacket from 860: 5e62a4c77c1d09c9
+	ClientboundDebugRendererPacket from 898: c1b7f46aadcfe12c
+SyncActorPropertyPacket 0xa5 serverbound=false
+	SyncActorPropertyPacket from 589: c5aa3c6bba9ecbd3
+AddVolumeEntityPacket 0xa6 serverbound=false
+	AddVolumeEntityPacket from 589: f4e003ff09ffff7c
+	AddVolumeEntityPacket from 944: 238303ceba6384e7
+RemoveVolumeEntityPacket 0xa7 serverbound=false
+	RemoveVolumeEntityPacket from 589: d6587cb37eb11241
+SimulationTypePacket 0xa8 serverbound=false
+	SimulationTypePacket from 589: 28642d1acdd47d97
+NpcDialoguePacket 0xa9 serverbound=false
+	NpcDialoguePacket from 589: 449ba34848a9d1e4
+EduUriResourcePacket 0xaa serverbound=false
+	EduUriResourcePacket from 589: 34d913cafe5ca798
+CreatePhotoPacket 0xab serverbound=true
+	CreatePhotoPacket from 589: 829b964ae3820861
+UpdateSubChunkBlocksPacket 0xac serverbound=false
+	UpdateSubChunkBlocksPacket from 589: 6ff07e800ad12167
+	UpdateSubChunkBlocksPacket from 944: 5a3ef02a5d8fc9b3
+SubChunkPacket 0xae serverbound=false
+	SubChunkPacket from 589: a99dee67a499edf5
+	SubChunkPacket from 818: 7810d464b9f25c42
+	SubChunkPacket from 2168: 6a55c9f3521b7963
+	SubChunkPacket from 2193: 9162f7562e2e0b22
+SubChunkRequestPacket 0xaf serverbound=true
+	SubChunkRequestPacket from 589: 62a15ce05562fd14
+	SubChunkRequestPacket from 1001: 22a6ea89b09c76a7
+PlayerStartItemCooldownPacket 0xb0 serverbound=false
+	PlayerStartItemCooldownPacket from 589: 81236476c716f3d5
+ScriptMessagePacket 0xb1 serverbound=true
+	ScriptMessagePacket from 589: a4866f126e0cdc41
+CodeBuilderSourcePacket 0xb2 serverbound=true
+	CodeBuilderSourcePacket from 589: a617358a0d8279cb
+	CodeBuilderSourcePacket from 685: ce5209e9c1a57e7f
+TickingAreasLoadStatusPacket 0xb3 serverbound=false
+	TickingAreasLoadStatusPacket from 589: 343398addbc72b26
+DimensionDataPacket 0xb4 serverbound=false
+	DimensionDataPacket from 589: 24050a778ce1b868
+	DimensionDataPacket from 975: 7d9589ae06f8d98b
+	DimensionDataPacket from 2168: 9b6a16662dd99ab4
+	DimensionDataPacket from 2193: 0e812c00bd5c6a9a
+	DimensionDataPacket from 2225: 72ebb6140af43ed1
+AgentActionEventPacket 0xb5 serverbound=false
+	AgentActionEventPacket from 589: 30a4ac4bc77ff68e
+ChangeMobPropertyPacket 0xb6 serverbound=true
+	ChangeMobPropertyPacket from 589: f0a7009e11bf502d
+LessonProgressPacket 0xb7 serverbound=false
+	LessonProgressPacket from 589: 253783cbd92ee753
+RequestAbilityPacket 0xb8 serverbound=true
+	RequestAbilityPacket from 589: ed31ea9150bf68ea
+RequestPermissionsPacket 0xb9 serverbound=true
+	RequestPermissionsPacket from 589: 04dbe264594d4d77
+ToastRequestPacket 0xba serverbound=false
+	ToastRequestPacket from 589: e893788cab6c4a7d
+UpdateAbilitiesPacket 0xbb serverbound=false
+	UpdateAbilitiesPacket from 589: c5290394f73ea9c6
+	UpdateAbilitiesPacket from 776: 85238943b7ca2a7d
+UpdateAdventureSettingsPacket 0xbc serverbound=false
+	UpdateAdventureSettingsPacket from 589: 3596acfeef88038e
+DeathInfoPacket 0xbd serverbound=false
+	DeathInfoPacket from 589: dbe4311acd46ecaf
+EditorNetworkPacket 0xbe serverbound=true
+	EditorNetworkPacket from 589: f845df52ca273121
+	EditorNetworkPacket from 712: 5c5c2b9a700bb943
+FeatureRegistryPacket 0xbf serverbound=false
+	FeatureRegistryPacket from 589: 91f0856ee09daf62
+ServerStatsPacket 0xc0 serverbound=false
+	ServerStatsPacket from 589: 0f859a4e29a840cb
+RequestNetworkSettingsPacket 0xc1 serverbound=true
+	RequestNetworkSettingsPacket from 589: ff875984319c84f5
+GameTestRequestPacket 0xc2 serverbound=true
+	GameTestRequestPacket from 589: 7bf8dff78590c79b
+GameTestResultsPacket 0xc3 serverbound=false
+	GameTestResultsPacket from 589: 0786654c19214d49
+UpdateClientInputLocksPacket 0xc4 serverbound=false
+	UpdateClientInputLocksPacket from 589: 7b42e679aa6b447c
+	UpdateClientInputLocksPacket from 944: 4323854f95e2e509
+CameraPresetsPacket 0xc6 serverbound=false
+	CameraPresetsPacket from 589: edbf1b8b7aaf3be1
+	CameraPresetsPacket from 594: 6392d4a05958fccf
+	CameraPresetsPacket from 618: f69e486fdb6cbc1a
+	CameraPresetsPacket from 712: 1c157f453bcc5981
+	CameraPresetsPacket from 729: 48684b1f191084c5
+	CameraPresetsPacket from 748: 6f13b2927c42c575
+	CameraPresetsPacket from 766: 4e2205f3c943e046
+	CameraPresetsPacket from 776: 95068ea45a94b5af
+	CameraPresetsPacket from 800: 72c2120c74baba8a
+	CameraPresetsPacket from 818: 7380ad0bf314fb04
+	CameraPresetsPacket from 2193: 40383aa277964077
+UnlockedRecipesPacket 0xc7 serverbound=false
+	UnlockedRecipesPacket from 589: 43cbb9b9ec7f1412
+CameraInstructionPacket 0x12c serverbound=false
+	CameraInstructionPacket from 589: 2e9f367a813d8c2e
+	CameraInstructionPacket from 618: ad69102808b8c06c
+	CameraInstructionPacket from 712: 532e9f26ac59e5d1
+	CameraInstructionPacket from 748: 62bacda1125fe517
+	CameraInstructionPacket from 818: 46f27ff4881c3f1e
+	CameraInstructionPacket from 827: 05700b429fcfad28
+	CameraInstructionPacket from 859: 269611b0b6eab663
+	CameraInstructionPacket from 924: 5fc63dd93ae82b5f
+	CameraInstructionPacket from 944: 42959ecceba5bf29
+CompressedBiomeDefinitionListPacket 0x12d serverbound=false
+	CompressedBiomeDefinitionListPacket from 589: e41fddde89c3451a
+TrimDataPacket 0x12e serverbound=false
+	TrimDataPacket from 589: 3c509a445053a57d
+OpenSignPacket 0x12f serverbound=false
+	OpenSignPacket from 589: 3672d77f74b4fbcc
+	OpenSignPacket from 944: 530db4b36afb6805
+AgentAnimationPacket 0x130 serverbound=false
+	AgentAnimationPacket from 589: 45ba0f5a61601ead
+RefreshEntitlementsPacket 0x131 serverbound=false
+	RefreshEntitlementsPacket from 589: abdeddafdcc06b02
+PlayerToggleCrafterSlotRequestPacket 0x132 serverbound=true
+	PlayerToggleCrafterSlotRequestPacket from 589: f43ca3747ed54c2f
+SetPlayerInventoryOptionsPacket 0x133 serverbound=true
+	SetPlayerInventoryOptionsPacket from 589: e8d16731701a5dbf
+SetHudPacket 0x134 serverbound=false
+	SetHudPacket from 589: b8097fda3fff2940
+	SetHudPacket from 786: ce3e342e83d5313c
+AwardAchievementPacket 0x135 serverbound=false
+	AwardAchievementPacket from 589: 00d54bcecf6e937e
+ClientboundCloseFormPacket 0x136 serverbound=false
+	ClientboundCloseFormPacket from 589: 3734fc94343c658c
+ServerboundLoadingScreenPacket 0x138 serverbound=true
+	ServerboundLoadingScreenPacket from 589: 01c34b652d752506
+JigsawStructureDataPacket 0x139 serverbound=false
+	JigsawStructureDataPacket from 589: 54afbe871dd6b085
+CurrentStructureFeaturePacket 0x13a serverbound=false
+	CurrentStructureFeaturePacket from 589: f99b77f0be7851b6
+ServerboundDiagnosticsPacket 0x13b serverbound=true
+	ServerboundDiagnosticsPacket from 589: ac0e7b60ea564128
+	ServerboundDiagnosticsPacket from 924: 91cab1908bed1861
+	ServerboundDiagnosticsPacket from 975: a143420da8493d93
+	ServerboundDiagnosticsPacket from 1001: fa8b17bab5bc1a9f
+	ServerboundDiagnosticsPacket from 2168: fb26c0f8dfee342a
+	ServerboundDiagnosticsPacket from 2193: 3c7843067b0a54a5
+	ServerboundDiagnosticsPacket from 2225: 9a5a0b73cda544dc
+CameraAimAssistPacket 0x13c serverbound=false
+	CameraAimAssistPacket from 589: 67065e11a1bfe87e
+	CameraAimAssistPacket from 766: 748dc6eece046803
+	CameraAimAssistPacket from 827: 8b19c5aabaf2b57a
+ContainerRegistryCleanupPacket 0x13d serverbound=false
+	ContainerRegistryCleanupPacket from 589: bb9d4d1092314d87
+	ContainerRegistryCleanupPacket from 712: 94012f5fc3483200
+	ContainerRegistryCleanupPacket from 729: a7c88ee4b9decacc
+MovementEffectPacket 0x13e serverbound=false
+	MovementEffectPacket from 589: 45ad7ca1ffb5f0c6
+SetMovementAuthorityPacket 0x13f serverbound=false
+	SetMovementAuthorityPacket from 589: 5ff7ebd280a236e0
+CameraAimAssistPresetsPacket 0x140 serverbound=false
+	CameraAimAssistPresetsPacket from 589: 9ebce3dc2c114cef
+	CameraAimAssistPresetsPacket from 776: 5aea46aa0a10d625
+	CameraAimAssistPresetsPacket from 800: 2f6095fba78f13d1
+	CameraAimAssistPresetsPacket from 898: 319f771b2399fe44
+	CameraAimAssistPresetsPacket from 924: 05d79cc6b0291532
+ClientCameraAimAssistPacket 0x141 serverbound=true
+	ClientCameraAimAssistPacket from 589: 6d4b625d9e460e8c
+ClientMovementPredictionSyncPacket 0x142 serverbound=true
+	ClientMovementPredictionSyncPacket from 589: 011eb5c3eb68a495
+	ClientMovementPredictionSyncPacket from 786: d88f08629f5e7103
+	ClientMovementPredictionSyncPacket from 898: 2a3ea26c0b8bbab8
+	ClientMovementPredictionSyncPacket from 975: c41069d809018164
+UpdateClientOptionsPacket 0x143 serverbound=true
+	UpdateClientOptionsPacket from 589: a1713f51e6c07482
+	UpdateClientOptionsPacket from 975: 6b94f85c4a395835
+PlayerVideoCapturePacket 0x144 serverbound=false
+	PlayerVideoCapturePacket from 589: 235f8d6487923765
+PlayerUpdateEntityOverridesPacket 0x145 serverbound=false
+	PlayerUpdateEntityOverridesPacket from 589: cb25ea95edc95da2
+	PlayerUpdateEntityOverridesPacket from 2168: 5f4614f3d99a0f7b
+PlayerLocationPacket 0x146 serverbound=false
+	PlayerLocationPacket from 589: ea4d14a3b922b59f
+	PlayerLocationPacket from 2168: a37efaeb11318113
+ClientboundControlSchemeSetPacket 0x147 serverbound=false
+	ClientboundControlSchemeSetPacket from 589: 4f37ca8e2d821921
+PrimitiveShapesPacket 0x148 serverbound=false
+	PrimitiveShapesPacket from 589: 5493e04d91401d36
+	PrimitiveShapesPacket from 859: c8f07a74fbd651d1
+	PrimitiveShapesPacket from 924: 9c03c66deecce003
+	PrimitiveShapesPacket from 975: 89bea41c6885d5d4
+	PrimitiveShapesPacket from 2193: c1cfe7d4dfff66a2
+ServerboundPackSettingChangePacket 0x149 serverbound=true
+	ServerboundPackSettingChangePacket from 589: 7c88cb2d34ea8114
+ClientboundDataStorePacket 0x14a serverbound=false
+	ClientboundDataStorePacket from 589: 760aa4b1db60f747
+	ClientboundDataStorePacket from 594: d7f246cf54460785
+	ClientboundDataStorePacket from 618: 435370f826e517f1
+	ClientboundDataStorePacket from 622: 23f73283f56dc1d1
+	ClientboundDataStorePacket from 630: bccaf1dabd2d0508
+	ClientboundDataStorePacket from 649: 7d54c82b28564a65
+	ClientboundDataStorePacket from 662: 5b8bd84389e47788
+	ClientboundDataStorePacket from 671: 95e12123e22b2fdb
+	ClientboundDataStorePacket from 685: dd4d099dc9b910e1
+	ClientboundDataStorePacket from 686: 99d7e3833e9a9600
+	ClientboundDataStorePacket from 712: 9e43a0bc70961127
+	ClientboundDataStorePacket from 729: 3cb3c9892e38da5d
+	ClientboundDataStorePacket from 748: 366005d1ce3c51a3
+	ClientboundDataStorePacket from 766: 757103aed385b025
+	ClientboundDataStorePacket from 776: 4df749adc7fa73bd
+	ClientboundDataStorePacket from 786: fdd61ee5424714e0
+	ClientboundDataStorePacket from 800: df79e5d1e3c9beab
+	ClientboundDataStorePacket from 818: c06fbc7592f4349f
+	ClientboundDataStorePacket from 819: 73b76d1d6cd4dbef
+	ClientboundDataStorePacket from 827: ebb75ef27887c6d0
+	ClientboundDataStorePacket from 844: f82753f1bd63628e
+	ClientboundDataStorePacket from 859: 373a03cc350f012f
+	ClientboundDataStorePacket from 860: 3510d0fe5b67df18
+	ClientboundDataStorePacket from 898: c9bffdb49b2c48e9
+	ClientboundDataStorePacket from 924: a608c7d143735265
+	ClientboundDataStorePacket from 944: 8c8285b280c644d0
+	ClientboundDataStorePacket from 975: 7274fda06b4cbb1b
+	ClientboundDataStorePacket from 1001: 2eb6c1d29a6c57b1
+	ClientboundDataStorePacket from 2168: 91bfae1cd7407235
+	ClientboundDataStorePacket from 2169: 43507c1bad5a2e0b
+	ClientboundDataStorePacket from 2193: d69d62478e24ab50
+	ClientboundDataStorePacket from 2225: fcd80350122825c8
+	ClientboundDataStorePacket from 2259: 0cad1eaa6dd29adb
+GraphicsOverrideParameterPacket 0x14b serverbound=false
+	GraphicsOverrideParameterPacket from 589: 40dc2456023bc3d6
+	GraphicsOverrideParameterPacket from 924: c96f1fadf8ed1c37
+	GraphicsOverrideParameterPacket from 1001: 6fee334af9b644bc
+ServerboundDataStorePacket 0x14c serverbound=true
+	ServerboundDataStorePacket from 589: b22b5788ec2a4441
+	ServerboundDataStorePacket from 924: 0d559aacb141c0d5
+	ServerboundDataStorePacket from 2259: ae006b3e3ebab850
+ClientboundDataDrivenUIShowScreenPacket 0x14d serverbound=false
+	ClientboundDataDrivenUIShowScreenPacket from 589: 06c254a81cffe088
+	ClientboundDataDrivenUIShowScreenPacket from 944: 000238ac8d4f6965
+ClientboundDataDrivenUICloseScreenPacket 0x14e serverbound=false
+	ClientboundDataDrivenUICloseScreenPacket from 589: 25cd5f406f17d7bf
+	ClientboundDataDrivenUICloseScreenPacket from 944: 9b9ac70c696e514e
+ClientboundDataDrivenUIReloadPacket 0x14f serverbound=false
+	ClientboundDataDrivenUIReloadPacket from 589: 0df35e577b5c5abc
+ClientboundTextureShiftPacket 0x150 serverbound=false
+	ClientboundTextureShiftPacket from 589: fac122fb3cd30ae8
+VoxelShapesPacket 0x151 serverbound=false
+	VoxelShapesPacket from 589: 9e02ef6d6945ed2f
+	VoxelShapesPacket from 944: 9b9f4fe03c0fec67
+CameraSplinePacket 0x152 serverbound=false
+	CameraSplinePacket from 589: 81fe6285eccbec79
+	CameraSplinePacket from 924: 3c2d283eb0f6a53b
+CameraAimAssistActorPriorityPacket 0x153 serverbound=false
+	CameraAimAssistActorPriorityPacket from 589: 814d6bb4850865cd
+ResourcePacksReadyForValidationPacket 0x154 serverbound=true
+	ResourcePacksReadyForValidationPacket from 589: 2cbe4db4962f8464
+LocatorBarPacket 0x155 serverbound=false
+	LocatorBarPacket from 589: c1388cec234cdfaf
+	LocatorBarPacket from 975: 9f2c26e9065c67cc
+PartyChangedPacket 0x156 serverbound=true
+	PartyChangedPacket from 589: 3baa0c3e4c090ce9
+	PartyChangedPacket from 975: 4427d4ba782273d9
+	PartyChangedPacket from 2225: 0db0a728b16ef58d
+ServerboundDataDrivenScreenClosedPacket 0x157 serverbound=true
+	ServerboundDataDrivenScreenClosedPacket from 589: 861bee5b761d58c0
+SyncWorldClocksPacket 0x158 serverbound=false
+	SyncWorldClocksPacket from 589: 0a22d140c5366ff5
+ClientboundAttributeLayerSyncPacket 0x159 serverbound=false
+	ClientboundAttributeLayerSyncPacket from 589: b893555fe8948e64
+	ClientboundAttributeLayerSyncPacket from 712: a3a27d15e29cbe0a
+	ClientboundAttributeLayerSyncPacket from 729: a72f49ba9d5ebdf6
+	ClientboundAttributeLayerSyncPacket from 924: 7ee78c36d1450ad6
+	ClientboundAttributeLayerSyncPacket from 975: 80f3299e5a9d6cc1
+	ClientboundAttributeLayerSyncPacket from 1001: f72e8f83b6aa4c03
+	ClientboundAttributeLayerSyncPacket from 2168: e1bfd436eb87b758
+	ClientboundAttributeLayerSyncPacket from 2193: e36385d20c11b690
+	ClientboundAttributeLayerSyncPacket from 2225: 859ed512484a10b7
+	ClientboundAttributeLayerSyncPacket from 2259: 43b4b7539e9ee049
+ServerStoreInfoPacket 0x15a serverbound=false
+	ServerStoreInfoPacket from 589: 01bb6772ba0447ba
+ServerPresenceInfoPacket 0x15b serverbound=false
+	ServerPresenceInfoPacket from 589: bbe12d284eb2defb
+	ServerPresenceInfoPacket from 1001: 31c7da42c8b6624c
+	ServerPresenceInfoPacket from 2168: 2bb179924e53dd3f
+ClientboundUpdateSoundDataPacket 0x15c serverbound=false
+	ClientboundUpdateSoundDataPacket from 589: 43d1505c11488dba
+	ClientboundUpdateSoundDataPacket from 2168: 746356a362420605
+	ClientboundUpdateSoundDataPacket from 2225: 5b1031972bfb8445
+SendPartyDestinationCookiePacket 0x15d serverbound=false
+	SendPartyDestinationCookiePacket from 589: e69945084809fa71
+PartyDestinationCookieResponsePacket 0x15e serverbound=true
+	PartyDestinationCookieResponsePacket from 589: 3572d673613ae2b7
+SetPlayerFurnaceOptionsPacket 0x15f serverbound=true
+	SetPlayerFurnaceOptionsPacket from 589: 0fcf75ff40a07873
+RecordStartedPacket 0x160 serverbound=false
+	RecordStartedPacket from 589: 226df14ff5376a9f
+ClientboundMatchmakingStatePacket 0x161 serverbound=false
+	ClientboundMatchmakingStatePacket from 589: 822d8240a99f737f
+ServerboundStonecutterSetRecipePacket 0x162 serverbound=true
+	ServerboundStonecutterSetRecipePacket from 589: 56f484e87cae0496
+ClientboundStonecutterSetRecipePacket 0x163 serverbound=false
+	ClientboundStonecutterSetRecipePacket from 589: 60f3101d1d708e23
+ServerboundMatchmakingCancelPacket 0x164 serverbound=true
+	ServerboundMatchmakingCancelPacket from 589: 73801e659337c0f0
+SetPassengerOfBlockPacket 0x165 serverbound=false
+	SetPassengerOfBlockPacket from 589: affba17613818946
+	SetPassengerOfBlockPacket from 2259: 1491ad9efe5eb3a5
+ServerboundCursorItemDragPacket 0x166 serverbound=true
+	ServerboundCursorItemDragPacket from 589: dd37b6ac722634dc
+ClientboundPlayAudioContentPacket 0x167 serverbound=false
+	ClientboundPlayAudioContentPacket from 589: da76f3831a061c39
+	ClientboundPlayAudioContentPacket from 594: 0b3dad1e21b89ebc
+	ClientboundPlayAudioContentPacket from 618: 774dd7d710c6f542
+	ClientboundPlayAudioContentPacket from 622: 70e477cf4a295916
+	ClientboundPlayAudioContentPacket from 630: 0f57921cb0e9841b
+	ClientboundPlayAudioContentPacket from 649: 655dc993d2b045b1
+	ClientboundPlayAudioContentPacket from 662: c4f99507aa3ded5b
+	ClientboundPlayAudioContentPacket from 671: fd4c19fe29f85a6a
+	ClientboundPlayAudioContentPacket from 685: 65d7c189543c2785
+	ClientboundPlayAudioContentPacket from 686: fb8d09f4b008d7bf
+	ClientboundPlayAudioContentPacket from 712: b4300ad93b229ee3
+	ClientboundPlayAudioContentPacket from 729: f40715f21da3c6a5
+	ClientboundPlayAudioContentPacket from 748: ae71ffe5f914c0b3
+	ClientboundPlayAudioContentPacket from 766: b3c703d4ee65b8d6
+	ClientboundPlayAudioContentPacket from 776: cf11b9519452b850
+	ClientboundPlayAudioContentPacket from 786: 3528a2c9faf4ff4e
+	ClientboundPlayAudioContentPacket from 800: cfa2f31578b435de
+	ClientboundPlayAudioContentPacket from 818: ea209c90e7e80414
+	ClientboundPlayAudioContentPacket from 819: 59a9ab426884da34
+	ClientboundPlayAudioContentPacket from 827: 92e8ab5d21878ce1
+	ClientboundPlayAudioContentPacket from 844: 294f7adb756d0694
+	ClientboundPlayAudioContentPacket from 859: 2ae83e24d592b7a7
+	ClientboundPlayAudioContentPacket from 860: 9e59b344868f0aa2
+	ClientboundPlayAudioContentPacket from 898: f01a6675583acf74
+	ClientboundPlayAudioContentPacket from 924: 252fe49b43bd1915
+	ClientboundPlayAudioContentPacket from 944: df52dc3483988c9a
+	ClientboundPlayAudioContentPacket from 975: 1bd946be89f507c9
+	ClientboundPlayAudioContentPacket from 1001: 6146de662771f884
+	ClientboundPlayAudioContentPacket from 2168: 6b3434814bc14a15
+	ClientboundPlayAudioContentPacket from 2169: 39c6eea71309ba74
+	ClientboundPlayAudioContentPacket from 2193: 5825f2548c0bcfc9
+	ClientboundPlayAudioContentPacket from 2225: 014286bf8710b160
+	ClientboundPlayAudioContentPacket from 2259: dd83fdc73c60b4f1
+ServerboundRegisterAudioContentPacket 0x168 serverbound=true
+	ServerboundRegisterAudioContentPacket from 589: ad069ea91ecfb78c
+ChatPacket 0x169 serverbound=true
+	ChatPacket from 589: 197e4700b0513065
+ServerboundRequestOnlineMusicPlaybackPacket 0x16a serverbound=true
+	ServerboundRequestOnlineMusicPlaybackPacket from 589: 755b8f81f2b84486
+ClientboundOnlineMusicPlaybackResponsePacket 0x16b serverbound=false
+	ClientboundOnlineMusicPlaybackResponsePacket from 589: f27fe8d12c792c8e
+PlayerToggleArmorVisibilityRequestPacket 0x16c serverbound=true
+	PlayerToggleArmorVisibilityRequestPacket from 589: bf5cf8294600c7fc
+ClientboundMusicPlaybackFailurePacket 0x16d serverbound=false
+	ClientboundMusicPlaybackFailurePacket from 589: 401350f5ed3809e3
+VirtualContainerOpenPacket 0x16e serverbound=false
+	VirtualContainerOpenPacket from 589: aaa01356b2bf2821
+	VirtualContainerOpenPacket from 2168: b58f55208a39f06a
+VirtualContainerClosePacket 0x16f serverbound=true
+	VirtualContainerClosePacket from 589: 09b464e11f19e351
